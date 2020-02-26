@@ -4,7 +4,7 @@ Here is the skeleton of a minimal prism, which does nothing.
 function(state, effect, statesHistory) {
 
     return {
-        state:  states[0],
+        state:  state,
         effect: effect,
     };
 }
