@@ -10,7 +10,7 @@ function(state, effect, statesHistory) {
 }
 ```
 
-`statesHistory` is an array of the successive values of the state object. `statesHistory[0]` is the current state, as it was before the prism chain, at the beginning of the mind step. `statesHistory[1]` is the state as it was on the previous mind step, ...etc.
+`statesHistory` is an array of the successive values of the state object. `statesHistory[0]` is the current state, as it was at the beginning of this mind step (before the prism chain). `statesHistory[1]` is the state as it was on the previous mind step, ...etc.
 
 `state` is the current state, as altered by the prism chain up to now.
 
