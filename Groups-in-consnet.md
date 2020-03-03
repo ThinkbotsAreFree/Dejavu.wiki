@@ -20,12 +20,13 @@ undefined
 i› js: n.linkItemsToGroup("friends", "Member", ["dog", "cat", "sis", "bro"])
 undefined
 
-i› js: n.findItemsInGroupsIntersection([{group:"family", linkType:"Member"}, {group:"friends", linkType:"Member"}])
+i› js: n.findItemsInGroupsIntersection([{group:"family", link:"Member"}, {group:"friends", link:"Member"}])
 [ 'sis', 'bro' ]
 
-i› js: n.findItemsInGroupsUnion([{group:"family", linkType:"Member"}, {group:"friends", linkType:"Member"}])
+i› js: n.findItemsInGroupsUnion([{group:"family", link:"Member"}, {group:"friends", link:"Member"}])
 [ 'dad', 'mum', 'sis', 'bro', 'dog', 'cat' ]
 
 i› js: n.findItemsInGroup("family", "Member")
 [ 'dad', 'mum', 'sis', 'bro' ]
+
 ```
