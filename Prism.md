@@ -25,4 +25,6 @@ function prism(data, effect) {
 
 `data.input` and `data.metaInput` are the lobule's input and meta-input for the current mind step.
 
+`data.output` and `data.metaOutput` will be the lobule's output and meta-output for the current mind step.
+
 `effect` is a temporary object that's received from the previous prism in the behavior chain, and that's sent to the following prism, to convey information about the current behavior. That's how a prism can influence the ones that come after it.
