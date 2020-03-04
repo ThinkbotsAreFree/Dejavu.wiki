@@ -2,10 +2,12 @@ Here is a skeleton of a minimal prism, which does nothing.
 
 ```javascript
 data = {
-    state:     {},
-    history:   {},
-    input:     {},
-    metaInput: {}
+    state:      {},
+    history:    {},
+    input:      {},
+    output:     {},
+    metaInput:  {},
+    metaOutput: {}
 }
 
 function prism(data, effect) {
